@@ -1,0 +1,13 @@
+
+Model Architecture:
+- CNN Encoder
+- LSTM Decoder
+
+Suggested Dataset:
+- Flickr8k
+- MS COCO
+
+Suggested Training:
+- TensorFlow / Keras
+- Adam Optimizer
+- Categorical Crossentropy
